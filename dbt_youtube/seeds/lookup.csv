@@ -1,0 +1,9 @@
+country_code,country_name,region,currency_code,is_active
+US,United States,North America,USD,true
+UK,United Kingdom,Europe,GBP,true
+IN,India,Asia,INR,true
+AU,Australia,Oceania,AUD,true
+DE,Germany,Europe,EUR,true
+FR,France,Europe,EUR,true
+CA,Canada,North America,CAD,true
+JP,Japan,Asia,JPY,true
