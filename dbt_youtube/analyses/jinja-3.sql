@@ -1,0 +1,24 @@
+{% set incre_flag = 1 %}
+{% set last_load = 3 %}
+
+SELECT 
+    
+    {% set col_list = ["sales_id","date_sk","gross_amount"] %}
+
+    {% for i in col_list %}
+        {{ i }}
+        {% if not loop.last %}, {% endif %}
+    {% endfor %}
+
+FROM 
+    {{ ref ('bronze_sales') }}
+
+
+{% if incre_flag == 1 %}
+
+
+    WHERE date_sk > {{ last_load }}
+
+
+{% endif %}
+
