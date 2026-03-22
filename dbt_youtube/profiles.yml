@@ -8,4 +8,12 @@ dbt_youtube:
       threads: 1
       token: dapi6c3a383da082b6dcc26b59c2a54b1fc5
       type: databricks
+    prod:
+      catalog: dbt_tutorial_prod
+      host: dbc-b77451a8-e2c6.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/d6a212ad35f39459
+      schema: default
+      threads: 1
+      token: dapi6c3a383da082b6dcc26b59c2a54b1fc5
+      type: databricks
   target: dev
